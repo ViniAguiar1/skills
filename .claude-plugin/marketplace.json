@@ -1,0 +1,14 @@
+{
+  "name": "viniaguiar-skills",
+  "description": "Agent Skills by Vinicius Aguiar, each tested on a real app with the result published.",
+  "owner": { "name": "Vinicius Aguiar", "url": "https://viniciusaguiardev.com.br" },
+  "plugins": [
+    {
+      "name": "agent-evals",
+      "source": { "source": "github", "repo": "ViniAguiar1/agent-evals" },
+      "description": "Builds evals for any LLM feature: scenarios, deterministic graders, calibrated LLM judge, pass rate, latency and cost in every report.",
+      "category": "development",
+      "tags": ["evals", "llm-as-judge", "testing"]
+    }
+  ]
+}
