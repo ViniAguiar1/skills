@@ -21,7 +21,6 @@ On claude.ai or Claude Desktop, add `ViniAguiar1/skills` under Customize › Plu
 | Skill | What it does | Proof |
 | --- | --- | --- |
 | [agent-evals](https://github.com/ViniAguiar1/agent-evals) | Builds evals for any LLM feature — chat, tool-using agents, RAG, classifiers, extraction — wired to the real code path, with pass rate, latency and cost per response. | WhatsApp triage example: 100% with the production prompt, 69% on the negative control without the reply rules. |
-
 | [ai-unit-economics](https://github.com/ViniAguiar1/ai-unit-economics) | Finds what each AI feature costs per customer and whether the price covers it: every model call inventoried, usage measured read-only, dated prices, margin per customer, ranked cost levers. | Real audit at Vox (2026-12-02): found 3 untracked AI costs and a WhatsApp agent resending ~16k tokens of history for 69-token replies. |
 
 More on [viniciusaguiardev.com.br/skills](https://viniciusaguiardev.com.br/en/skills).
